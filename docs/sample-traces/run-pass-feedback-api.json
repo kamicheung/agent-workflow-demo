@@ -1,0 +1,245 @@
+[
+  {
+    "id": "0674dfff-0db6-4951-b39b-5ce56e552e5e",
+    "type": "run_started",
+    "run_id": "sample-pass",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:26.972573+00:00",
+    "payload": {
+      "request_preview": "Build a FastAPI endpoint that accepts customer feedback and stores it in Postgre"
+    }
+  },
+  {
+    "id": "7155cd95-6f8e-4be9-89df-08815e1bcd0e",
+    "type": "preflight_started",
+    "run_id": "sample-pass",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:26.974459+00:00",
+    "payload": {}
+  },
+  {
+    "id": "0d3afac4-01e5-41cc-857c-9a1c4303b543",
+    "type": "preflight_check",
+    "run_id": "sample-pass",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:26.974464+00:00",
+    "payload": {
+      "id": "request_schema",
+      "status": "passed"
+    }
+  },
+  {
+    "id": "a6812be1-a583-40ba-90b4-9d547e366b00",
+    "type": "preflight_check",
+    "run_id": "sample-pass",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:26.975553+00:00",
+    "payload": {
+      "id": "recipe_resolved",
+      "status": "passed",
+      "recipe_id": "fastapi_feature_v1"
+    }
+  },
+  {
+    "id": "6d9751cb-19f6-4dba-a56d-2b4284a9483b",
+    "type": "preflight_check",
+    "run_id": "sample-pass",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:26.977783+00:00",
+    "payload": {
+      "id": "policy_schema_valid",
+      "status": "passed"
+    }
+  },
+  {
+    "id": "5597f79f-ddfb-46c7-b17e-bdee94dbdfce",
+    "type": "node_completed",
+    "run_id": "sample-pass",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:26.978910+00:00",
+    "payload": {
+      "workspace_path": "/tmp/harness-traces/sample-pass"
+    }
+  },
+  {
+    "id": "b807e5cc-1d36-4755-86c1-e2e53f8d028a",
+    "type": "node_started",
+    "run_id": "sample-pass",
+    "node": "planner",
+    "timestamp": "2026-06-17T04:38:26.979126+00:00",
+    "payload": {}
+  },
+  {
+    "id": "06effe04-eb2d-4293-a9e3-6aae29f7d74b",
+    "type": "structured_output",
+    "run_id": "sample-pass",
+    "node": "planner",
+    "timestamp": "2026-06-17T04:38:26.979339+00:00",
+    "payload": {
+      "schema": "SpecOutput",
+      "valid": true
+    }
+  },
+  {
+    "id": "f9220fe2-ecb0-4bb1-8817-667b87eac47a",
+    "type": "node_completed",
+    "run_id": "sample-pass",
+    "node": "planner",
+    "timestamp": "2026-06-17T04:38:26.979343+00:00",
+    "payload": {}
+  },
+  {
+    "id": "6588c83b-0a5d-4051-8cd6-daee9bdb0ecd",
+    "type": "node_started",
+    "run_id": "sample-pass",
+    "node": "generator",
+    "timestamp": "2026-06-17T04:38:26.979474+00:00",
+    "payload": {}
+  },
+  {
+    "id": "d7258a02-4d93-4da7-ab87-1144f960cebe",
+    "type": "tool_invoked",
+    "run_id": "sample-pass",
+    "node": "generator",
+    "timestamp": "2026-06-17T04:38:26.979561+00:00",
+    "payload": {
+      "tool": "file_write",
+      "path": "app/main.py"
+    }
+  },
+  {
+    "id": "451ef3fb-4f3c-47be-8068-17054ba084c1",
+    "type": "tool_invoked",
+    "run_id": "sample-pass",
+    "node": "generator",
+    "timestamp": "2026-06-17T04:38:26.979627+00:00",
+    "payload": {
+      "tool": "file_write",
+      "path": "app/models.py"
+    }
+  },
+  {
+    "id": "ee77e53b-4f3b-4f68-8192-d6101555352d",
+    "type": "tool_invoked",
+    "run_id": "sample-pass",
+    "node": "generator",
+    "timestamp": "2026-06-17T04:38:26.979702+00:00",
+    "payload": {
+      "tool": "file_write",
+      "path": "tests/test_feedback.py"
+    }
+  },
+  {
+    "id": "6e68e414-a64c-41a4-b2b9-905884eeda63",
+    "type": "node_completed",
+    "run_id": "sample-pass",
+    "node": "generator",
+    "timestamp": "2026-06-17T04:38:26.979783+00:00",
+    "payload": {
+      "files": [
+        "app/main.py",
+        "app/models.py",
+        "tests/test_feedback.py"
+      ]
+    }
+  },
+  {
+    "id": "72e8b819-e15e-43e8-85bd-d9409e517117",
+    "type": "node_started",
+    "run_id": "sample-pass",
+    "node": "evaluator",
+    "timestamp": "2026-06-17T04:38:26.979900+00:00",
+    "payload": {}
+  },
+  {
+    "id": "f5d6c586-ccc8-4d1f-9e14-52e6f0c0b199",
+    "type": "evaluator_verdict",
+    "run_id": "sample-pass",
+    "node": "evaluator",
+    "timestamp": "2026-06-17T04:38:27.497455+00:00",
+    "payload": {
+      "verdict": "passed",
+      "retry_recommended": false
+    }
+  },
+  {
+    "id": "a68a2f6c-1493-4017-8d8d-60bcb6d94096",
+    "type": "policy_result",
+    "run_id": "sample-pass",
+    "node": "evaluator",
+    "timestamp": "2026-06-17T04:38:27.497471+00:00",
+    "payload": {
+      "checks": [
+        {
+          "id": "artifact_completeness",
+          "status": "passed",
+          "detail": null,
+          "exit_code": null,
+          "reason": null
+        },
+        {
+          "id": "policy_architecture_policy_v1_pydantic_model",
+          "status": "passed",
+          "detail": null,
+          "exit_code": null,
+          "reason": null
+        },
+        {
+          "id": "policy_architecture_policy_v1_router",
+          "status": "passed",
+          "detail": null,
+          "exit_code": null,
+          "reason": null
+        },
+        {
+          "id": "policy_architecture_policy_v1_tests",
+          "status": "passed",
+          "detail": null,
+          "exit_code": null,
+          "reason": null
+        },
+        {
+          "id": "ruff",
+          "status": "passed",
+          "detail": "\u001b[1;32mAll checks passed!\u001b[0m\n",
+          "exit_code": 0,
+          "reason": null
+        },
+        {
+          "id": "pytest",
+          "status": "passed",
+          "detail": ".                                                                        [100%]\n=============================== warnings summary ===============================\nbackend/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1\n  StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 1 warning in 0.10s\n",
+          "exit_code": 0,
+          "reason": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "80f404df-5aae-48a1-acfb-a5ca7b79b55c",
+    "type": "node_completed",
+    "run_id": "sample-pass",
+    "node": "evaluator",
+    "timestamp": "2026-06-17T04:38:27.497476+00:00",
+    "payload": {}
+  },
+  {
+    "id": "32d7fabc-e9cf-4d47-ad8e-d6458367c324",
+    "type": "node_started",
+    "run_id": "sample-pass",
+    "node": "report",
+    "timestamp": "2026-06-17T04:38:27.498082+00:00",
+    "payload": {}
+  },
+  {
+    "id": "3acd6e6c-b254-4f8b-9779-fee864ef81dc",
+    "type": "run_completed",
+    "run_id": "sample-pass",
+    "node": "report",
+    "timestamp": "2026-06-17T04:38:27.499327+00:00",
+    "payload": {
+      "verdict": "passed",
+      "status": "completed"
+    }
+  }
+]

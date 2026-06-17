@@ -1,0 +1,29 @@
+id: fastapi_feature_v1
+name: FastAPI Feature Delivery
+description: Single-sprint API feature from natural language request
+
+nodes:
+  - preflight
+  - planner
+  - generator
+  - evaluator
+  - report
+
+policies:
+  - architecture_policy_v1
+  - code_quality_policy_v1
+
+handoffs:
+  - handoffs/spec.json
+  - handoffs/sprint_contract.json
+
+required_artifacts:
+  - artifacts/validation_report.json
+  - .ai/provenance.json
+
+max_retries: 1
+
+default_files:
+  - app/main.py
+  - app/models.py
+  - tests/test_feedback.py

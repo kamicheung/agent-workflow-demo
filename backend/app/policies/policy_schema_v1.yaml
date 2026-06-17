@@ -1,0 +1,11 @@
+schema_version: "1.0"
+kind: "agentic_policy_schema"
+
+required_fields:
+  - schema_version
+  - kind
+  - id
+  - name
+
+allowed_kinds:
+  - agentic_policy

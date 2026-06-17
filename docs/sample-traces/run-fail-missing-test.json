@@ -1,0 +1,198 @@
+[
+  {
+    "id": "961ec165-bbc0-454b-a4e9-01528b1f6d16",
+    "type": "run_started",
+    "run_id": "sample-fail",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:27.505278+00:00",
+    "payload": {
+      "request_preview": "Build a FastAPI endpoint that accepts customer feedback and stores it in Postgre"
+    }
+  },
+  {
+    "id": "0e2fee88-e264-410a-a359-b4f6142bc31e",
+    "type": "preflight_started",
+    "run_id": "sample-fail",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:27.505611+00:00",
+    "payload": {}
+  },
+  {
+    "id": "f5c84f25-fd8b-4b63-8ddc-1ce11f1d20f0",
+    "type": "preflight_check",
+    "run_id": "sample-fail",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:27.505615+00:00",
+    "payload": {
+      "id": "request_schema",
+      "status": "passed"
+    }
+  },
+  {
+    "id": "f933bd6c-2c3e-4003-9bc2-45f300efa3e1",
+    "type": "preflight_check",
+    "run_id": "sample-fail",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:27.506210+00:00",
+    "payload": {
+      "id": "recipe_resolved",
+      "status": "passed",
+      "recipe_id": "fastapi_feature_v1"
+    }
+  },
+  {
+    "id": "e421d3ca-d7c5-49af-b261-647b55037355",
+    "type": "preflight_check",
+    "run_id": "sample-fail",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:27.508591+00:00",
+    "payload": {
+      "id": "policy_schema_valid",
+      "status": "passed"
+    }
+  },
+  {
+    "id": "3b994e48-b199-4bd1-bd55-eed55baa194c",
+    "type": "node_completed",
+    "run_id": "sample-fail",
+    "node": "preflight",
+    "timestamp": "2026-06-17T04:38:27.509468+00:00",
+    "payload": {
+      "workspace_path": "/tmp/harness-traces/sample-fail"
+    }
+  },
+  {
+    "id": "dbb95f08-da15-4f12-b827-d0e54aa4aa34",
+    "type": "node_started",
+    "run_id": "sample-fail",
+    "node": "planner",
+    "timestamp": "2026-06-17T04:38:27.509645+00:00",
+    "payload": {}
+  },
+  {
+    "id": "a4ee98e9-c1ec-40df-9a5c-315436dc769a",
+    "type": "structured_output",
+    "run_id": "sample-fail",
+    "node": "planner",
+    "timestamp": "2026-06-17T04:38:27.509847+00:00",
+    "payload": {
+      "schema": "SpecOutput",
+      "valid": true
+    }
+  },
+  {
+    "id": "e562b043-a3ef-4616-8a5f-c6dd6813f888",
+    "type": "node_completed",
+    "run_id": "sample-fail",
+    "node": "planner",
+    "timestamp": "2026-06-17T04:38:27.509851+00:00",
+    "payload": {}
+  },
+  {
+    "id": "9aca3ecf-4540-4a8c-a532-b0e6b6b75081",
+    "type": "node_started",
+    "run_id": "sample-fail",
+    "node": "generator",
+    "timestamp": "2026-06-17T04:38:27.509970+00:00",
+    "payload": {}
+  },
+  {
+    "id": "915f33d8-5084-44f9-a04d-ed84c9449c72",
+    "type": "tool_invoked",
+    "run_id": "sample-fail",
+    "node": "generator",
+    "timestamp": "2026-06-17T04:38:27.510049+00:00",
+    "payload": {
+      "tool": "file_write",
+      "path": "app/main.py"
+    }
+  },
+  {
+    "id": "93e021d5-a7ec-4d74-87a5-e36bbefc117a",
+    "type": "tool_invoked",
+    "run_id": "sample-fail",
+    "node": "generator",
+    "timestamp": "2026-06-17T04:38:27.510122+00:00",
+    "payload": {
+      "tool": "file_write",
+      "path": "app/models.py"
+    }
+  },
+  {
+    "id": "132d4008-a07d-45c7-9406-4ad4b18d711f",
+    "type": "node_completed",
+    "run_id": "sample-fail",
+    "node": "generator",
+    "timestamp": "2026-06-17T04:38:27.510201+00:00",
+    "payload": {
+      "files": [
+        "app/main.py",
+        "app/models.py"
+      ]
+    }
+  },
+  {
+    "id": "b8a534af-51ba-4940-97d5-df2581ca9a7a",
+    "type": "node_started",
+    "run_id": "sample-fail",
+    "node": "evaluator",
+    "timestamp": "2026-06-17T04:38:27.510302+00:00",
+    "payload": {}
+  },
+  {
+    "id": "761c2e74-d97f-41a0-b445-a7dd7a459a8b",
+    "type": "evaluator_verdict",
+    "run_id": "sample-fail",
+    "node": "evaluator",
+    "timestamp": "2026-06-17T04:38:27.510414+00:00",
+    "payload": {
+      "verdict": "failed",
+      "retry_recommended": false
+    }
+  },
+  {
+    "id": "e823ac94-defe-4cb8-823d-cdd6b94f70a9",
+    "type": "policy_result",
+    "run_id": "sample-fail",
+    "node": "evaluator",
+    "timestamp": "2026-06-17T04:38:27.510419+00:00",
+    "payload": {
+      "checks": [
+        {
+          "id": "artifact_completeness",
+          "status": "failed",
+          "detail": "Missing: tests/test_feedback.py",
+          "exit_code": null,
+          "reason": null
+        }
+      ]
+    }
+  },
+  {
+    "id": "6b84cb14-25ac-4446-bad8-b86a6ed614ec",
+    "type": "node_completed",
+    "run_id": "sample-fail",
+    "node": "evaluator",
+    "timestamp": "2026-06-17T04:38:27.510424+00:00",
+    "payload": {}
+  },
+  {
+    "id": "b9bb1383-57e1-438f-91ad-69b0bd2ef928",
+    "type": "node_started",
+    "run_id": "sample-fail",
+    "node": "report",
+    "timestamp": "2026-06-17T04:38:27.510554+00:00",
+    "payload": {}
+  },
+  {
+    "id": "8bbc434b-a52c-4265-a6a4-8890ff89bcb3",
+    "type": "run_completed",
+    "run_id": "sample-fail",
+    "node": "report",
+    "timestamp": "2026-06-17T04:38:27.512131+00:00",
+    "payload": {
+      "verdict": "failed",
+      "status": "failed"
+    }
+  }
+]

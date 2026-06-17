@@ -1,0 +1,39 @@
+schema_version: "1.0"
+kind: "agentic_policy"
+id: "code_quality_policy_v1"
+name: "Code quality policy"
+domain: "python"
+description: "Safety and quality guardrails for generated code."
+
+defaults: {}
+
+command_policy:
+  forbidden_commands: []
+  blocked_patterns:
+    - "eval\\("
+    - "exec\\("
+    - "sk-[a-zA-Z0-9]{10,}"
+
+file_policy:
+  protected_files:
+    - ".env"
+  allow_protected_file_changes: false
+
+evidence_policy:
+  required_artifacts: []
+
+env_preflight:
+  required_env: []
+
+verification:
+  commands:
+    - "ruff check ."
+    - "pytest -q"
+  pass_criteria:
+    require_all_commands_success: true
+    fail_on_missing_artifact: false
+
+rules:
+  blocked_patterns:
+    - "eval\\("
+    - "exec\\("

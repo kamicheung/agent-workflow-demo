@@ -1,0 +1,36 @@
+schema_version: "1.0"
+kind: "agentic_policy"
+id: "architecture_policy_v1"
+name: "Architecture policy"
+domain: "fastapi"
+description: "API structure and model requirements."
+
+defaults: {}
+
+command_policy:
+  forbidden_commands: []
+  blocked_patterns: []
+
+file_policy:
+  protected_files: []
+  allow_protected_file_changes: true
+
+evidence_policy:
+  required_artifacts:
+    - "artifacts/validation_report.json"
+  screenshot_evidence:
+    enabled: false
+
+env_preflight:
+  required_env: []
+
+verification:
+  commands: []
+  pass_criteria:
+    require_all_commands_success: true
+    fail_on_missing_artifact: true
+
+rules:
+  require_router_or_app: true
+  require_pydantic_model: true
+  require_test_directory: true

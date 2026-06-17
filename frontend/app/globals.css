@@ -1,0 +1,265 @@
+:root {
+  color-scheme: dark;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background: #0b1020;
+  color: #e8ecf5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+.header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.5rem;
+}
+
+.sub {
+  color: #9aa7c0;
+  font-size: 0.9rem;
+}
+
+.composer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.composer textarea {
+  min-height: 100px;
+  padding: 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #24304f;
+  background: #141b31;
+  color: #e8ecf5;
+  resize: vertical;
+}
+
+.composer button {
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #3a4d78;
+  background: #1a2440;
+  color: #e8ecf5;
+}
+
+.composer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  font-size: 0.78rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid #3a4d78;
+  background: #141b31;
+  color: #9ecbff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.secondary-grid {
+  margin-top: 1rem;
+}
+
+.stage-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .grid,
+  .stage-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: #141b31;
+  border: 1px solid #24304f;
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+}
+
+.card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #9aa7c0;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.checklist li {
+  padding: 0.25rem 0;
+  font-size: 0.85rem;
+}
+
+.ok {
+  color: #5ee08a;
+}
+
+.bad {
+  color: #ff7b7b;
+}
+
+.warn {
+  color: #f5c451;
+}
+
+.artifact-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  padding: 0.2rem 0;
+}
+
+.timeline {
+  max-height: 280px;
+  overflow: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72rem;
+}
+
+.timeline-row {
+  padding: 0.25rem 0;
+  border-bottom: 1px solid #24304f;
+}
+
+.final {
+  margin-top: 1rem;
+}
+
+.pill {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  background: #24304f;
+  font-size: 0.75rem;
+}
+
+.provenance {
+  margin-top: 0.75rem;
+  max-height: 200px;
+  overflow: auto;
+  background: #0b1020;
+  border: 1px solid #24304f;
+  border-radius: 8px;
+  padding: 0.6rem;
+  font-size: 0.72rem;
+  white-space: pre-wrap;
+}
+
+.stage-nav-btn {
+  display: flex;
+  gap: 0.55rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.55rem 0.65rem;
+  margin-bottom: 0.35rem;
+  border-radius: 8px;
+  border: 1px solid #24304f;
+  background: #0f1528;
+  color: #e8ecf5;
+}
+
+.stage-nav-btn.selected {
+  border-color: #5ee08a;
+  background: #152038;
+}
+
+.stage-nav-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  font-size: 0.82rem;
+}
+
+.stage-inspector h2 {
+  margin-bottom: 0.35rem;
+}
+
+.stage-section {
+  margin-top: 0.75rem;
+  border-top: 1px solid #24304f;
+  padding-top: 0.5rem;
+}
+
+.stage-section summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #9ecbff;
+  margin-bottom: 0.45rem;
+}
+
+.stage-pre {
+  margin: 0;
+  max-height: 320px;
+  overflow: auto;
+  background: #0b1020;
+  border: 1px solid #24304f;
+  border-radius: 8px;
+  padding: 0.6rem;
+  font-size: 0.72rem;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.check-detail {
+  margin: 0.35rem 0 0;
+  padding: 0.45rem;
+  background: #0b1020;
+  border: 1px solid #24304f;
+  border-radius: 6px;
+  font-size: 0.68rem;
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.stage-checks li {
+  margin-bottom: 0.45rem;
+}
+
+.file-panel {
+  margin-bottom: 0.45rem;
+}
+
+.file-panel summary {
+  cursor: pointer;
+  color: #9ecbff;
+  font-size: 0.82rem;
+}
