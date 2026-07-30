@@ -102,7 +102,3 @@ Sample traces: [docs/sample-traces/](docs/sample-traces/)
 - Tool invocation (`file_write`, ruff, pytest)
 - Provenance artifacts (`.ai/provenance.json`)
 - Ops-style trace dashboard (checklist, artifacts, timeline)
-
-## What this is not
-
-Not a copy of internal Jira/Cursor/Oban pipelines — same **harness patterns**, public-safe domain.
